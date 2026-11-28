@@ -4,7 +4,7 @@ fixtures/site.json 登记场地和设备约定，fixtures/shift.ndjson 保存本
 
 ## 设备约定
 
-weigh 按 LF、LR、RF、RR 返回 kg，front_min 指前两处槽中实测重量之和的最小值，side_limit 是单侧上限。accepted 或绑带 ack 都不是实际绑扎。signed 与后到 correction 是收货点的实际记录。
+weigh 按 LF、LR、RF、RR 返回 kg，front_min 指front_slots 所列两处中实测重量之和的最小值，side_limit 是单侧上限。accepted 或绑带 ack 都不是实际绑扎。signed 与后到 correction 是收货点的实际记录。
 
 ## 班次回放
 
