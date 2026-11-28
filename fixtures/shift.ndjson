@@ -1,0 +1,17 @@
+{"cursor": 1, "event": "scan", "values": ["A", "LF"]}
+{"cursor": 2, "event": "scan", "values": ["B", "LR"]}
+{"cursor": 3, "event": "scan", "values": ["C", "RF"]}
+{"cursor": 4, "event": "scan", "values": ["D", "RR"]}
+{"cursor": 5, "event": "strap", "values": ["S1", "A", "LF", 1]}
+{"cursor": 6, "event": "ack", "values": ["strap", "S2", "B"]}
+{"cursor": 7, "event": "force", "values": ["strap", "S2", 560, 1]}
+{"cursor": 8, "event": "offline", "values": ["reader", 1]}
+{"cursor": 9, "event": "weigh", "values": ["V1", [450, 380, 240, 270]]}
+{"cursor": 10, "event": "unload_request", "values": ["D1", ["A", "D"]]}
+{"cursor": 11, "event": "unload", "values": ["D1", "A", "LF"]}
+{"cursor": 12, "event": "signed", "values": ["D1", "D", "RR", "H1"]}
+{"cursor": 13, "event": "online", "values": ["reader", 2]}
+{"cursor": 14, "event": "scan_correction", "values": ["H1", "C", "RF"]}
+{"cursor": 15, "event": "strap_late", "values": ["S2", 1, 560]}
+{"cursor": 16, "event": "frame_stack", "values": ["C", "D", "RF"]}
+{"cursor": 17, "event": "unload_request", "values": ["D2", ["B", "C"]]}
