@@ -1,11 +1,15 @@
 """从本机协议入口实测续读和原始发件。"""
 
 import json
+import os
+import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from threading import Thread
 import unittest
 from urllib.request import Request, urlopen
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from feed import Replay, read_trace
 
@@ -39,3 +43,7 @@ class TraceTests(unittest.TestCase):
                 finally:
                     server.shutdown()
                     worker.join(timeout=2)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

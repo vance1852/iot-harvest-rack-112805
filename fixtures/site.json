@@ -1,39 +1,22 @@
 {
   "vehicle": {
     "id": "V1",
-    "slots": [
-      "LF",
-      "LR",
-      "RF",
-      "RR"
-    ],
+    "slots": ["LF", "LR", "RF", "RR"],
+    "slot_capacity": 600,
+    "sides": [["LF", "LR"], ["RF", "RR"]],
     "side_limit": 860,
+    "front_slots": ["LF", "RF"],
     "front_min": 300,
-    "front_slots": [
-      "LF",
-      "RF"
-    ]
+    "slot_access": {"LF": "side", "LR": "tail", "RF": "side", "RR": "tail"},
+    "stop_faces": {"D1": ["tail", "side"], "D2": ["tail", "side"]}
   },
   "racks": [
-    [
-      "A",
-      450,
-      "D1"
-    ],
-    [
-      "B",
-      380,
-      "D2"
-    ],
-    [
-      "C",
-      240,
-      "D2"
-    ],
-    [
-      "D",
-      270,
-      "D1"
-    ]
+    {"id": "A", "mass": 450, "destination": "D1", "allowed_slots": ["LF", "LR", "RF", "RR"]},
+    {"id": "B", "mass": 380, "destination": "D2", "allowed_slots": ["LF", "LR", "RF", "RR"]},
+    {"id": "C", "mass": 240, "destination": "D2", "allowed_slots": ["LF", "RF"]},
+    {"id": "D", "mass": 270, "destination": "D1", "allowed_slots": ["RF", "RR"]}
+  ],
+  "stacks": [
+    {"outer": "C", "inner": "D", "slot": "RF", "note": "C 为外层可见架，D 被压在内层，读码只见 C"}
   ]
 }
